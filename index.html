@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Mon IA</title>
+
+<style>
+body{
+  font-family: Arial;
+  background:#111;
+  color:white;
+  text-align:center;
+  margin:0;
+}
+
+header{
+  background:#6c5ce7;
+  padding:30px;
+}
+
+input, button{
+  padding:10px;
+  margin-top:20px;
+}
+
+#rep{
+  margin-top:30px;
+  font-size:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🤖 Mon IA Chat</h1>
+</header>
+
+<input id="q" placeholder="écris...">
+<button onclick="go()">envoyer</button>
+
+<div id="rep"></div>
+
+<script>
+function go(){
+let q = document.getElementById("q").value.toLowerCase();
+let r = "";
+
+if(q.includes("bonjour")) r = "salut 👋";
+else if(q.includes("ça va")) r = "oui tranquille et toi ?";
+else if(q.includes("1+1")) r = "2";
+else if(q.includes("qui es tu")) r = "je suis ton IA perso 🤖";
+else r = "je sais pas répondre à ça";
+
+document.getElementById("rep").innerText = r;
+}
+</script>
+
+</body>
+</html>
